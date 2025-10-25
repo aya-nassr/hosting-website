@@ -1,0 +1,109 @@
+
+body {
+    overflow-x: hidden;
+}
+.logo{
+    width: 70px;
+    height: 50px;
+}
+.carousel-indicators {
+    bottom: -28px !important;
+}
+
+.carousel-control-prev {
+  transform: translateX(-60%);
+}
+.carousel-control-next {
+  transform: translateX(60%);
+}
+
+
+
+.form-check-input{
+    cursor: pointer;
+}
+.badge{
+    background-color: #FFE87A;
+}
+.nav-link:hover {
+  color: #dc3545 !important; 
+   margin-bottom: -10px;
+  border-bottom: 3px solid #dc3545 !important;
+}
+
+.tab-links {
+  display: flex;
+  justify-content: center;
+  gap: 6rem; 
+}
+
+.card:hover{
+    cursor: pointer;
+    transform: translateY(-1%);
+}
+.qouta-icon {
+    opacity: 0.2;              
+}
+.qouta-text-overlay {
+    position: relative; 
+    padding-left: 80px;  
+    padding-top: 50px;  
+}
+.img-fluid:hover{
+  cursor: pointer;
+  transform: translate(-4%);
+}
+
+.content-box {
+    background-color: #F7FAFE; 
+   
+}
+
+
+.element-top-center {
+    top: -5px; 
+    left: 33%;
+    
+}
+
+.element-bottom-left {
+    bottom: 60px;
+    left: 0px;
+    transform: translate(-30%); 
+}
+.element-bottom-right {
+    bottom: 30px;
+    right: 0px;
+    transform: translate(30%); 
+}
+.footer{
+  background-color: red;
+}
+.fab:hover{
+color: black;
+}
+
+
+
+@media (min-width: 768px) {
+  .tab-links {
+    gap: 3rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .tab-links {
+    gap: 15rem;
+  }
+}
+@media (max-width: 576px) {
+  .carousel-control-prev {
+    transform: translateX(-40%);
+  }
+  .carousel-control-next {
+    transform: translateX(40%);
+  }
+  .tab-links {
+    gap: 2rem;
+  }
+}
